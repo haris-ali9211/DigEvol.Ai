@@ -18,6 +18,144 @@
 			background: none !important;
 			padding: 0 !important;
 		}
+
+		.center_Button {
+			margin-top: 20px;
+		}
+
+		.background {
+			background-image: linear-gradient(135deg, var(--e-global-color-100efa4) 0%, var(--e-global-color-3460580) 100%);
+		}
+
+
+		/* --------------------------------------------- */
+
+
+
+
+		.container {
+			/* width: 1000px;
+			position: relative;
+			display: flex;
+			justify-content: space-between;
+			flex-wrap: wrap; */
+
+		}
+
+		.container .card {
+			/* position: relative; */
+		}
+
+		.container .card .face {
+			/* width: 300px;
+			height: 200px;
+			transition: .4s; */
+
+		}
+
+		.container .card .face.face1 {
+			/* position: relative;
+			background: #333;
+			display: flex;
+			justify-content: center;
+			align-content: center;
+			align-items: center;*/
+			z-index: 1;  
+			transform: translateY(100px);
+		}
+
+		.container .card:hover .face.face1 {
+			transform: translateY(0);
+			box-shadow:
+				inset 0 0 60px whitesmoke,
+				inset 20px 0 80px #f0f,
+				inset -20px 0 80px #0ff,
+				inset 20px 0 300px #f0f,
+				inset -20px 0 300px #0ff,
+				0 0 50px #fff,
+				-10px 0 80px #f0f,
+				10px 0 80px #0ff;
+
+		}
+
+
+		.container .card .face.face1 .content {
+			opacity: .2;
+			transition: 0.5s;
+			text-align: center;
+
+
+
+
+
+
+		}
+
+		.container .card:hover .face.face1 .content {
+			opacity: 1;
+
+		}
+
+		.container .card .face.face1 .content i {
+			font-size: 3em;
+			color: white;
+			display: inline-block;
+
+		}
+
+		.container .card .face.face1 .content h3 {
+			font-size: 1em;
+			color: white;
+			text-align: center;
+
+
+		}
+
+		.container .card .face.face1 .content a {
+			transition: .5s;
+		}
+
+		.container .card .face.face2 {
+			position: relative;
+			background: whitesmoke;
+			display: flex;
+			align-items: center;
+			justify-content: center;
+			padding: 20px;
+			box-sizing: border-box;
+			box-shadow: 0 20px 50px rgba(0, 0, 0, .8);
+			transform: translateY(-100px);
+		}
+
+		.container .card:hover .face.face2 {
+			transform: translateY(0);
+
+
+		}
+
+		.container .card .face.face2 .content p,
+		a {
+			font-size: 10pt;
+			margin: 0;
+			padding: 0;
+			color: #333;
+		}
+
+		.container .card .face.face2 .content a {
+			text-decoration: none;
+			color: black;
+			box-sizing: border-box;
+			outline: 1px dashed #333;
+			padding: 10px;
+			margin: 15px 0 0;
+			display: inline-block;
+		}
+
+		.container .card .face.face2 .content a:hover {
+			background: #333;
+			color: whitesmoke;
+			box-shadow: inset 0px 0px 10px rgba(0, 0, 0, 0.5);
+		}
 	</style>
 	<link rel='stylesheet' href='./assets/css/bdt-uikit.css' type='text/css' media='all' />
 	<link rel='stylesheet' id='element-pack-site-css' href='./assets/css/element-pack-site.css' type='text/css'
@@ -380,59 +518,83 @@
 					</div>
 				</div>
 			</section>
-			<section
-				class="elementor-section elementor-top-section elementor-element elementor-element-e869015 elementor-section-boxed elementor-section-height-default elementor-section-height-default elementor-invisible"
-				data-id="e869015" data-element_type="section"
-				data-settings="{&quot;animation&quot;:&quot;fadeInUp&quot;}">
-				<div class="elementor-container elementor-column-gap-default">
-					<div class="elementor-column elementor-col-100 elementor-top-column elementor-element elementor-element-c0db863"
-						data-id="c0db863" data-element_type="column">
-						<div class="elementor-widget-wrap elementor-element-populated">
-							<section
-								class="elementor-section elementor-inner-section elementor-element elementor-element-38f677b elementor-section-boxed elementor-section-height-default elementor-section-height-default"
-								data-id="38f677b" data-element_type="section">
-								<div class="elementor-container elementor-column-gap-default">
-									<div class="elementor-column elementor-col-33 elementor-inner-column elementor-element elementor-element-b87dd11 elementor-invisible"
-										data-id="b87dd11" data-element_type="column"
-										data-settings="{&quot;animation&quot;:&quot;fadeInDown&quot;}">
-										<div class="elementor-widget-wrap elementor-element-populated">
-											<div class="elementor-element elementor-element-e39d6ac elementor-widget-mobile__width-inherit ekit-equal-height-enable elementor-widget elementor-widget-elementskit-icon-box"
-												data-id="e39d6ac" data-element_type="widget"
-												data-widget_type="elementskit-icon-box.default">
-												<div class="elementor-widget-container">
-													<div class="ekit-wid-con"> <!-- link opening -->
-														<!-- end link opening -->
 
-														<div
-															class="elementskit-infobox text-center text-center icon-top-align elementor-animation-   ">
-															<div class="elementskit-box-header">
-																<div class="elementskit-info-box-icon ">
-																	<img width="77" height="88"
-																		src="./assets/images/icon_4.png"
-																		class="attachment- size-" alt=""
-																		loading="lazy" />
-																</div>
-															</div>
-															<div class="box-body">
-																<div class="elementskit-info-box-title">
-																	Automation </div>
-																<p>Experts in industrial automation </p>
-																<div class="box-footer disable_hover_button">
-																	<div class="btn-wraper">
-																		<a href="#" target="_self" rel=""
-																			class="elementskit-btn whitespace--normal elementor-animation-">
-																			Learn More
+
+			<div class="container">
+
+				<section
+					class="elementor-section elementor-top-section elementor-element elementor-element-e869015 elementor-section-boxed elementor-section-height-default elementor-section-height-default elementor-invisible"
+					data-id="e869015" data-element_type="section"
+					data-settings="{&quot;animation&quot;:&quot;fadeInUp&quot;}">
+					<div class="elementor-container elementor-column-gap-default">
+						<div class="elementor-column elementor-col-100 elementor-top-column elementor-element elementor-element-c0db863"
+							data-id="c0db863" data-element_type="column">
+							<div class="elementor-widget-wrap elementor-element-populated">
+								<section
+									class="elementor-section elementor-inner-section elementor-element elementor-element-38f677b elementor-section-boxed elementor-section-height-default elementor-section-height-default"
+									data-id="38f677b" data-element_type="section">
+									<div class="elementor-container elementor-column-gap-default">
+										<div class="elementor-column elementor-col-33 elementor-inner-column elementor-element elementor-element-b87dd11 elementor-invisible"
+											data-id="b87dd11" data-element_type="column"
+											data-settings="{&quot;animation&quot;:&quot;fadeInDown&quot;}">
+											<div class="elementor-widget-wrap elementor-element-populated">
+												<div class="elementor-element elementor-element-e39d6ac elementor-widget-mobile__width-inherit ekit-equal-height-enable elementor-widget elementor-widget-elementskit-icon-box"
+													data-id="e39d6ac" data-element_type="widget"
+													data-widget_type="elementskit-icon-box.default">
+													<div class="elementor-widget-container">
+														<div class="ekit-wid-con"> <!-- link opening -->
+															<!-- end link opening -->
+
+															<div class="card">
+																<div
+																	class="elementskit-infobox text-center text-center icon-top-align elementor-animation- face face1">
+																	<div class="content">
+																		<div class="elementskit-box-header">
+																			<div class="elementskit-info-box-icon ">
+																				<img width="77" height="88"
+																					src="./assets/images/icon_4.png"
+																					class="attachment- size-" alt=""
+																					loading="lazy" />
+																			</div>
+																		</div>
+																		<div class="box-body">
+																			<div class="elementskit-info-box-title">
+																				Automation </div>
+																			<p>Experts in industrial automation </p>
+																			<div
+																				class="box-footer disable_hover_button">
+																				<div class="btn-wraper">
+																					<a href="#" target="_self" rel=""
+																						class="elementskit-btn whitespace--normal elementor-animation-">
+																						Learn More
+																						<i aria-hidden="true"
+																							class="fas fa-chevron-right"></i>
+																					</a>
+																				</div>
+																			</div>
+																		</div>
+
+																		<div class="icon-hover">
 																			<i aria-hidden="true"
-																				class="fas fa-chevron-right"></i>
-																		</a>
+																				class="icon icon-right-mark"></i>
+																		</div>
 																	</div>
 																</div>
-															</div>
 
-															<div class="icon-hover">
-																<i aria-hidden="true" class="icon icon-right-mark"></i>
-															</div>
+																<div class="face face2">
+																	<div class="content">
+																		<p> Lorem ipsum dolor sit amet consectetur
+																			adipisicing elit. Unde ab repudiandae,
+																			explicabo
+																			voluptate et hic cum ratione a. Officia
+																			delectus illum perferendis maiores quia
+																			molestias
+																			vitae fugiat aspernatur alias corporis?</p>
+																		<a href="#" type="button">Read More</a>
+																	</div>
+																</div>
 
+															</div>
 
 
 														</div>
@@ -440,112 +602,137 @@
 												</div>
 											</div>
 										</div>
-									</div>
-									<div class="elementor-column elementor-col-33 elementor-inner-column elementor-element elementor-element-af8fd1e elementor-invisible"
-										data-id="af8fd1e" data-element_type="column"
-										data-settings="{&quot;animation&quot;:&quot;fadeInDown&quot;}">
-										<div class="elementor-widget-wrap elementor-element-populated">
-											<div class="elementor-element elementor-element-a29bafd elementor-widget-mobile__width-inherit ekit-equal-height-enable elementor-widget elementor-widget-elementskit-icon-box"
-												data-id="a29bafd" data-element_type="widget"
-												data-widget_type="elementskit-icon-box.default">
-												<div class="elementor-widget-container">
-													<div class="ekit-wid-con"> <!-- link opening -->
-														<!-- end link opening -->
+										<div class="elementor-column elementor-col-33 elementor-inner-column elementor-element elementor-element-af8fd1e elementor-invisible"
+											data-id="af8fd1e" data-element_type="column"
+											data-settings="{&quot;animation&quot;:&quot;fadeInDown&quot;}">
+											<div class="elementor-widget-wrap elementor-element-populated">
+												<div class="elementor-element elementor-element-a29bafd elementor-widget-mobile__width-inherit ekit-equal-height-enable elementor-widget elementor-widget-elementskit-icon-box"
+													data-id="a29bafd" data-element_type="widget"
+													data-widget_type="elementskit-icon-box.default">
+													<div class="elementor-widget-container">
+														<div class="ekit-wid-con"> <!-- link opening -->
+															<!-- end link opening -->
 
-														<div
-															class="elementskit-infobox text-center text-center icon-top-align elementor-animation-   ">
-															<div class="elementskit-box-header">
-																<div class="elementskit-info-box-icon ">
-																	<img width="77" height="88"
-																		src="./assets/images/icon_6.png"
-																		class="attachment- size-" alt=""
-																		loading="lazy" />
-																</div>
-															</div>
-															<div class="box-body">
-																<div class="elementskit-info-box-title">
-																	Machine Learning </div>
-																<p>Know your clients with our ML tools acc. to their
-																	behaviour statistics </p>
-																<div class="box-footer disable_hover_button">
-																	<div class="btn-wraper">
-																		<a href="#" target="_self" rel=""
-																			class="elementskit-btn whitespace--normal elementor-animation-">
-																			Learn More
-																			<i aria-hidden="true"
-																				class="fas fa-chevron-right"></i>
-																		</a>
+															<div
+																class="elementskit-infobox text-center text-center icon-top-align elementor-animation-   ">
+																<div class="elementskit-box-header">
+																	<div class="elementskit-info-box-icon ">
+																		<img width="77" height="88"
+																			src="./assets/images/icon_6.png"
+																			class="attachment- size-" alt=""
+																			loading="lazy" />
 																	</div>
 																</div>
+																<div class="box-body">
+																	<div class="elementskit-info-box-title">
+																		Machine Learning </div>
+																	<p>Know your clients with our ML tools acc. to their
+																		behaviour statistics </p>
+																	<div class="box-footer disable_hover_button">
+																		<div class="btn-wraper">
+																			<a href="#" target="_self" rel=""
+																				class="elementskit-btn whitespace--normal elementor-animation-">
+																				Learn More
+																				<i aria-hidden="true"
+																					class="fas fa-chevron-right"></i>
+																			</a>
+																		</div>
+																	</div>
+																</div>
+
+																<div class="icon-hover">
+																	<i aria-hidden="true"
+																		class="icon icon-right-mark"></i>
+																</div>
+
+
+
 															</div>
+														</div>
+													</div>
+												</div>
+											</div>
+										</div>
+										<div class="elementor-column elementor-col-33 elementor-inner-column elementor-element elementor-element-c6869d9 elementor-invisible"
+											data-id="c6869d9" data-element_type="column"
+											data-settings="{&quot;animation&quot;:&quot;fadeInDown&quot;}">
+											<div class="elementor-widget-wrap elementor-element-populated">
+												<div class="elementor-element elementor-element-cdbd995 elementor-widget-mobile__width-inherit ekit-equal-height-enable elementor-widget elementor-widget-elementskit-icon-box"
+													data-id="cdbd995" data-element_type="widget"
+													data-widget_type="elementskit-icon-box.default">
+													<div class="elementor-widget-container">
+														<div class="ekit-wid-con"> <!-- link opening -->
+															<!-- end link opening -->
 
-															<div class="icon-hover">
-																<i aria-hidden="true" class="icon icon-right-mark"></i>
+															<div
+																class="elementskit-infobox text-center text-center icon-top-align elementor-animation-   ">
+																<div class="elementskit-box-header">
+																	<div class="elementskit-info-box-icon ">
+																		<img width="77" height="88"
+																			src="./assets/images/icon_5.png"
+																			class="attachment- size-" alt=""
+																			loading="lazy" />
+																	</div>
+																</div>
+																<div class="box-body">
+																	<div class="elementskit-info-box-title">
+																		Big data </div>
+																	<p>AI tools to identify resultset among trillions
+																	</p>
+																	<div class="box-footer disable_hover_button">
+																		<div class="btn-wraper">
+																			<a href="#" target="_self" rel=""
+																				class="elementskit-btn whitespace--normal elementor-animation-">
+																				Learn More
+																				<i aria-hidden="true"
+																					class="fas fa-chevron-right"></i>
+																			</a>
+																		</div>
+																	</div>
+																</div>
+
+																<div class="icon-hover">
+																	<i aria-hidden="true"
+																		class="icon icon-right-mark"></i>
+																</div>
+
+
+
 															</div>
-
-
-
 														</div>
 													</div>
 												</div>
 											</div>
 										</div>
 									</div>
-									<div class="elementor-column elementor-col-33 elementor-inner-column elementor-element elementor-element-c6869d9 elementor-invisible"
-										data-id="c6869d9" data-element_type="column"
-										data-settings="{&quot;animation&quot;:&quot;fadeInDown&quot;}">
-										<div class="elementor-widget-wrap elementor-element-populated">
-											<div class="elementor-element elementor-element-cdbd995 elementor-widget-mobile__width-inherit ekit-equal-height-enable elementor-widget elementor-widget-elementskit-icon-box"
-												data-id="cdbd995" data-element_type="widget"
-												data-widget_type="elementskit-icon-box.default">
-												<div class="elementor-widget-container">
-													<div class="ekit-wid-con"> <!-- link opening -->
-														<!-- end link opening -->
-
-														<div
-															class="elementskit-infobox text-center text-center icon-top-align elementor-animation-   ">
-															<div class="elementskit-box-header">
-																<div class="elementskit-info-box-icon ">
-																	<img width="77" height="88"
-																		src="./assets/images/icon_5.png"
-																		class="attachment- size-" alt=""
-																		loading="lazy" />
-																</div>
-															</div>
-															<div class="box-body">
-																<div class="elementskit-info-box-title">
-																	Big data </div>
-																<p>AI tools to identify resultset among trillions </p>
-																<div class="box-footer disable_hover_button">
-																	<div class="btn-wraper">
-																		<a href="#" target="_self" rel=""
-																			class="elementskit-btn whitespace--normal elementor-animation-">
-																			Learn More
-																			<i aria-hidden="true"
-																				class="fas fa-chevron-right"></i>
-																		</a>
-																	</div>
-																</div>
-															</div>
-
-															<div class="icon-hover">
-																<i aria-hidden="true" class="icon icon-right-mark"></i>
-															</div>
 
 
-
-														</div>
-													</div>
+									<div class="center_Button">
+										<div class="elementor-element elementor-element-cb79a22 elementor-align-center elementor-widget elementor-widget-button"
+											data-id="cb79a22" data-element_type="widget"
+											data-widget_type="button.default">
+											<div class="elementor-widget-container">
+												<div class="elementor-button-wrapper">
+													<a href="#"
+														class="elementor-button-link elementor-button elementor-size-md background"
+														role="button">
+														<span class="elementor-button-content-wrapper">
+															<span class="elementor-button-text">Load More
+																<i aria-hidden="true" class="fas fa-chevron-right"></i>
+															</span>
+														</span>
+													</a>
 												</div>
 											</div>
 										</div>
 									</div>
-								</div>
-							</section>
+
+								</section>
+							</div>
 						</div>
 					</div>
-				</div>
-			</section>
+				</section>
+			</div>
 			<!--
 				<section class="elementor-section elementor-top-section elementor-element elementor-element-a61020f elementor-section-boxed elementor-section-height-default elementor-section-height-default elementor-invisible" data-id="a61020f" data-element_type="section" data-settings="{&quot;animation&quot;:&quot;fadeInUp&quot;}">
 						<div class="elementor-container elementor-column-gap-default">
