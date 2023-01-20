@@ -165,21 +165,31 @@
 .image{
   width: 50%;
 }
+.imageTitle{
+	width:23%;
+	margin-right: 10px;
+
+}
+
+.title{
+	display: flex;
+	align-items: center;
+}
 
 .section:nth-child(1) .side_01{
   background-color: #5A54DF;
 }
 
 .section:nth-child(1) .side_02{
-  background-color: #807bdf;
+  background-color: #F5F5F5 ;
 }
 
 .section:nth-child(2) .side_01{
-  background-color: #5268a8;
+  background-color: #e0c31e;
 }
 
 .section:nth-child(2) .side_02{
-  background-color: #a8bacb;
+  background-color: #F5F5F5;
 }
 
 .section:nth-child(3) .side_01{
@@ -187,5 +197,5 @@
 }
 
 .section:nth-child(3) .side_02{
-  background-color: #b2cba8;
+  background-color: #F5F5F5;
 }
