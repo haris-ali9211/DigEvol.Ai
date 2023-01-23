@@ -2,7 +2,7 @@
  * {
 	 box-sizing: border-box;
 }
- body {
+ .bodySub {
 	 background: #222;
 	 padding: 0;
 	 margin: 0;
@@ -11,6 +11,9 @@
 	 font-size: 13px;
 	 text-transform: uppercase;
 	 color: #000;
+	 border-radius: 25px;
+
+	
 }
  header {
 	 background-color: #fff;
@@ -175,10 +178,6 @@
 	display: flex;
 	align-items: center;
 }
-.subContent{
-	display: flex;
-	flex-direction: column;
-}
 
 .section:nth-child(1) .side_01{
   background-color: #5A54DF;
@@ -197,7 +196,7 @@
 }
 
 .section:nth-child(3) .side_01{
-  background-color: #782f71;
+  background-color: #2f5d78;
 }
 
 .section:nth-child(3) .side_02{
